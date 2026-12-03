@@ -1,0 +1,29 @@
+# Virtual environments & Python caches
+env/
+venv/
+.venv/
+gestion_etudiant/env/
+__pycache__/
+*.py[cod]
+*.pyo
+
+# IDE & OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Vendor dependencies & user uploads (may contain personal photos/files)
+gestion_etudiant/vendor/
+gestion_etudiant/uploads/
+gestion_etudiant/static/uploads/
+
+# Logs & temporary files
+*.log
+gestion_etudiant/docs/project_report.html

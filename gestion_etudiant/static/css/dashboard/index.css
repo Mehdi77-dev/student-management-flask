@@ -1,0 +1,161 @@
+/* Dashboard Styles - Clean 2D Orange Theme */
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    background:#c65a1e;       /* warm book orange */
+    ; /* Dark orange sidebar */
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    padding: 20px 0;
+}
+
+.sidebar a {
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-weight: 500;
+    border-radius: 6px;
+}
+
+/* Main Content */
+.main-content {
+    margin-left: 250px;
+    padding: 20px;
+    min-height: 100vh;
+    background: #ffffff; /* White background */
+    position: relative;
+}
+
+/* Top Navbar */
+.top-navbar {
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #f1f1f1;
+    position: relative;
+    z-index: 1;
+}
+
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.user-profile img {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+/* Dashboard Cards */
+.dashboard-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+    margin-bottom: 20px;
+    height: 100%;
+    border: 1px solid #f1f1f1;
+    position: relative;
+    z-index: 1;
+}
+
+/* Card Icon (keep original icon colors, just 2D) */
+.card-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 26px;
+    color: #fff;
+}
+
+/* Color variants for dashboard stat icons */
+.card-icon.blue { background: #3b82f6; }
+.card-icon.green { background: #22c55e; }
+.card-icon.orange { background: #c65a1e; }
+.card-icon.pink { background: #ec4899; }
+
+.card-icon i { color: #fff; }
+
+/* Headings */
+.dashboard-card h5 {
+    color:#c65a1e;       /* warm book orange */
+    ; /* Dark orange accent */
+    font-size: 13px;
+    margin-bottom: 8px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.dashboard-card h2 {
+    font-size: 2.4rem;
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #333; /* Dark gray */
+}
+
+/* Tables & Lists */
+.student-table {
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.activity-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.activity-item {
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.activity-item:last-child {
+    border-bottom: none;
+}
+
+.activity-icon {
+    width: 40px;
+    height: 40px;
+    background : #c65a1e;       /* warm book orange */
+    ; /* Dark orange */
+    color: #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .main-content {
+        margin-left: 0;
+        padding: 10px;
+    }
+    
+    .top-navbar {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
